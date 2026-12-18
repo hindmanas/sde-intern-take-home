@@ -5,6 +5,8 @@ The tool layer for Alcovia's assistant: eight tools over HTTP. Access rules, dat
 *Stack:* Node.js 18+ · Express 5 · Zod 4 (validates args *and* generates the `GET /tools` schemas) · Jest + Supertest. The JSON files are read-only; changes go to `actions_log.jsonl`, which is replayed on startup.
 
 ```bash
+git clone https://github.com/hindmanas/sde-intern-take-home.git test-clone
+cd test-clone
 npm install
 npm start          # http://localhost:3000  (PORT to change)
 npm test           # 138 tests, each file uses its own temp action log
